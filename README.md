@@ -42,5 +42,5 @@ A model garden cultivates predefined models, frameworks, and approved patterns.
 A system garden cultivates the conditions for systems to emerge, interact, compete, adapt, and evolve.
 
 <img width="1206" height="1876" alt="image" src="https://github.com/user-attachments/assets/3d304e11-9b4c-466f-a8ec-77db68dbd8f5" />
-<img width="1206" height="1876" alt="image" src="https://github.com/user-attachments/assets/fb231c9a-3648-4d8d-8713-2c4aeff1279e" />
+<img width="716" height="960" alt="image" src="https://github.com/user-attachments/assets/50e3c63f-12d0-4133-bb6b-3b8c854ac5e8" />
 <img width="1206" height="1261" alt="image" src="https://github.com/user-attachments/assets/9fee0d9a-2b57-4587-880f-b1d3c6fc208f" />
