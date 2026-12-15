@@ -1,20 +1,28 @@
-Nothing In Particular  
-System From Systems  
-COVID Test Demo  
+# Nothing In Particular System From Systems
+**COVID Test Demo** 
   
 @ 2026. Adam James Whitney | Sweet As Hell Designs | All Rights Reserved  
   
-Anyone who went through high school or university during COVID already knows what **the antithesis of a network** feels like: thirty muted black boxes on a Zoom grid, Canvas crashing at 11:58 PM, and group-project slides overwriting each other in isolated lanes. At the same time, that exact cohort quietly invented workarounds—coordinating at 2 AM through Discord custom statuses, live cursors on a blank doc, or named placeholder files in a shared folder without holding a single meeting.  
-To reach them, strip away all heavy jargon so the architecture doesn't wear a costume. Frame the demo around a **"nothing-in-particular" everyday moment**—like surviving a midnight exam cram, throwing together an indie game jam, or splitting a dorm food run—where typing **one structured name** (an empty 0-byte file or a single status URI) lets everyone act like a real-time agent that pieces together a working system on sight.  
-## 1. The First-Level Namespace Trick (Why It Feels Effortless)  
+Anyone who went through high school or university during COVID already knows what **the antithesis of a network** feels like: thirty muted black boxes on a Zoom grid, Canvas crashing at 11:58 PM, and group-project slides overwriting each other in isolated lanes.
+
+At the same time, that exact cohort quietly invented workarounds—coordinating at 2 AM through Discord custom statuses, live cursors on a blank doc, or named placeholder files in a shared folder without holding a single meeting.
+
+To reach them, strip away all heavy jargon so the architecture doesn't wear a costume. Frame the demo around a **"nothing-in-particular" everyday moment**—like surviving a midnight exam cram, throwing together an indie game jam, or splitting a dorm food run—where typing **one structured name** (an empty 0-byte file or a single status URI) lets everyone act like a real-time agent that pieces together a working system on sight.
+
+## 1. The First-Level Namespace Trick (Why It Feels Effortless)
+
 Instead of hiding data inside bloated apps, accounts, or black-box AI classifiers that guess what people mean, put the coordination hooks directly in the **first-level identifiers** of a lightweight namespace:  
 ```
 cst:// [1: shared-moment] / [2: what-i-bring] / [3: open-edge-to-complement] / [4: @who-or-slot]
 ```
-* **Zero payload required:** An empty 0-byte file or single status string carries all the structural meaning in its path, consuming almost zero compute or bandwidth while acting as pure potential until matched.  
-* **Glance-to-value recognition:** Neither a human nor a tiny script has to "parse" a database; when Identifier 2 (what-i-bring) on one node matches Identifier 3 (open-edge) on another, the two designs visibly lock together like complementary puzzle edges.  
-* **Universal applicability:** Because the system doesn't care *what* the content is ("nothing in particular"), changing the first identifier from bio-midterm to indie-zine or st-paul-ride-share spawns a completely new working ecosystem using the exact same four-slot grammar.  
-## 2. The Casual One-Interaction Demo ("The 1 AM Study Commons")  
+* **Zero payload required:** An empty 0-byte file or single status string carries all the structural meaning in its path, consuming almost zero compute or bandwidth while acting as pure potential until matched.
+  
+* **Glance-to-value recognition:** Neither a human nor a tiny script has to "parse" a database; when Identifier 2 (what-i-bring) on one node matches Identifier 3 (open-edge) on another, the two designs visibly lock together like complementary puzzle edges.
+   
+* **Universal applicability:** Because the system doesn't care *what* the content is ("nothing in particular"), changing the first identifier from bio-midterm to indie-zine or st-paul-ride-share spawns a completely new working ecosystem using the exact same four-slot grammar.
+  
+## 2. The Casual One-Interaction Demo ("The 1 AM Study Commons")
+
 Hand someone a phone or laptop showing three live ambient identifiers already floating in a local room, and ask them to make **one interaction**: drop a single line naming what they have and what edge they leave open.  
 
 | Step / Signal | First-Level Namespace Identifier Broadcast | What the Agent / Human Pieces Together in Real Time |
@@ -25,11 +33,16 @@ Hand someone a phone or laptop showing three live ambient identifiers already fl
 | The User's 1 Interaction | cst://org-chem/reaction-diagrams/need-flashcards/@you | Instant emergence: First-level slots cross-lock (reaction-diagrams \\leftrightarrow need-diagrams and need-flashcards \\leftrightarrow flashcards-ch1-4) inside @dev's lofi-timer-room. |
 | Collision Twist (+1\\text{s}) | cst://org-chem/reaction-diagrams/need-flashcards/@leo | Rather than crashing or overwriting @you, @leo's client sees reaction-diagrams already live in the broadcast and phase-shifts to practice-quiz-ch5—turning a dead-end duplicate into wider coverage. |
   
-**3. Why Complementing Designs Paint Themselves**  
-Once someone sees that single line snap the study group together without a host, login, or central server, show how swapping just the words inside the exact same four namespace levels builds completely different systems effortlessly:  
-* **Bedroom Music / Beat Cypher:** cst://friday-flip/drum-stem-92bpm/open-bassline/@rae + cst://friday-flip/synth-bass-92bpm/open-vocals/@kai \rightarrow A full track arrangement emerges asynchronously without anyone managing a master DAW project.  
-* **Campus Mutual Aid / Dorm Move-Out:** cst://mac-groveland-move/pickup-truck-2pm/need-boxes/@sam + cst://mac-groveland-move/20-cardboard-boxes/need-haul/@priya \rightarrow Logistics self-assemble from two complementary edges finding each other in local state-time.  
-* **24-Hour Hackathon / Zine Drop:** cst://winter-jam/pixel-sprites/need-physics-loop/@lin + cst://winter-jam/physics-loop/need-sound-fx/@omar \rightarrow Independent designs stay 100% sovereign on each creator's machine while forming a larger system-from-systems the second their first-level identifiers align.  
+**3. Why Complementing Designs Paint Themselves**
+
+Once someone sees that single line snap the study group together without a host, login, or central server, show how swapping just the words inside the exact same four namespace levels builds completely different systems effortlessly:
+
+* **Bedroom Music / Beat Cypher:** cst://friday-flip/drum-stem-92bpm/open-bassline/@rae + cst://friday-flip/synth-bass-92bpm/open-vocals/@kai \rightarrow A full track arrangement emerges asynchronously without anyone managing a master DAW project.
+
+* **Campus Mutual Aid / Dorm Move-Out:** cst://mac-groveland-move/pickup-truck-2pm/need-boxes/@sam + cst://mac-groveland-move/20-cardboard-boxes/need-haul/@priya \rightarrow Logistics self-assemble from two complementary edges finding each other in local state-time.
+
+* **24-Hour Hackathon / Zine Drop:** cst://winter-jam/pixel-sprites/need-physics-loop/@lin + cst://winter-jam/physics-loop/need-sound-fx/@omar \rightarrow Independent designs stay 100% sovereign on each creator's machine while forming a larger system-from-systems the second their first-level identifiers align.
+   
 ## 4. Playable Single-File Demo (casual_emergence.html)  
 Save this single block as casual_emergence.html and open it in any browser (zero installs, zero servers). A student types **one casual identifier string** and presses Enter to watch the agent match complementary edges, phase-shift around a collision, and quarantine noise on the spot:  
 ```
